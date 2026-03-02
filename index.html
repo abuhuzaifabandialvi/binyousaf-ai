@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bin Yusuf | The Legacy of Luxury</title>
+    <meta name="description"
+        content="The Art of Fragrance, The Legacy of Yusuf. Discover the pinnacle of ultra-premium perfumes.">
+    <!-- Font families: Playfair Display (Serif), Montserrat (Sans) for modern luxury -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Montserrat:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- GSAP for smooth animations -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Floating Gold Dust Container -->
+    <div id="gold-dust"></div>
+
+    <!-- Navigation -->
+    <nav class="glass-navbar">
+        <div class="nav-logo-container">
+            <div class="royal-monogram">
+                <span class="monogram-text">BY</span>
+                <div class="monogram-crest"></div>
+            </div>
+            <div class="brand-text-wrapper">
+                <div class="nav-brand">Bin Yusuf</div>
+                <div class="nav-tagline">Royal Fragrances</div>
+            </div>
+        </div>
+        <ul class="nav-menu">
+            <li><a href="#hero">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#packages">Collections</a></li>
+            <li><a href="#testimonials">Reviews</a></li>
+            <li><a href="#discovery">Discovery Kit</a></li>
+        </ul>
+        <div class="nav-mobile-toggle"><i class="fas fa-bars"></i></div>
+    </nav>
+
+    <!-- SECTION 1: HERO BANNER -->
+    <section id="hero" class="hero-section parallax-parent">
+        <div class="hero-background parallax-child" data-speed="0.4">
+            <img src="assets/bin_yusuf_hero.png" alt="Bin Yusuf Crystal Bottle">
+            <div class="hero-overlay"></div>
+        </div>
+
+        <div class="hero-content">
+            <div class="hero-text-container fade-up-gsap">
+                <h1 class="fluid-title">The Art of Fragrance, <br> <span class="gold-text">The Legacy of Yusuf</span>
+                </h1>
+                <p class="fluid-subtitle">An olfactory masterpiece crafted for the elite. Indulge in perfection.</p>
+
+                <!-- Glowing Wax Seal Button -->
+                <div class="wax-seal-container seal-trigger">
+                    <button class="wax-seal-btn" aria-label="Claim 35% Discount">
+                        <div class="seal-inner">
+                            <span class="seal-text-circle">CLAIM YOUR DISCOUNT • BIN YUSUF •</span>
+                            <span class="seal-center">35%<br>OFF</span>
+                        </div>
+                        <div class="seal-glow"></div>
+                        <div class="wax-drip drip-left"></div>
+                        <div class="wax-drip drip-mid"></div>
+                        <div class="wax-drip drip-right"></div>
+                    </button>
+                    <span class="seal-label">For Test Accounts</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION: ABOUT US -->
+    <section id="about" class="about-section">
+        <div class="container text-center fade-up-gsap">
+            <h2 class="section-title">The Essence of Bin Yusuf</h2>
+            <div class="gold-divider"></div>
+            <p class="section-desc about-text">Bin Yusuf is a premium fragrance house dedicated to crafting the finest
+                perfumes that blend Eastern heritage with modern elegance.</p>
+        </div>
+    </section>
+
+    <!-- SECTION 2: THE MAJESTIC PACKAGES -->
+    <section id="packages" class="packages-section">
+        <div class="container text-center">
+            <h2 class="section-title fade-up-gsap">The Majestic Packages</h2>
+            <div class="gold-divider fade-up-gsap"></div>
+            <p class="section-desc fade-up-gsap">Curated expressions of absolute luxury.</p>
+
+            <div class="packages-grid">
+                <!-- 1. Oud Al-Yusuf -->
+                <div class="glass-card package-card fade-up-gsap mist-hover">
+                    <div class="card-image-wrapper aura-target">
+                        <img src="assets/pkg_royal.png" alt="Oud Al-Yusuf">
+                        <div class="aura-glow"></div>
+                    </div>
+                    <div class="card-content">
+                        <h3>Oud Al-Yusuf</h3>
+                        <p class="pkg-subtitle">"The Scent of Kings"</p>
+                        <p class="pkg-desc">An opulent blend of pure Cambodian Oud and rare spices, designed for those
+                            who command respect.</p>
+                        <button class="btn-royal-outline js-explore">Explore Oud</button>
+                    </div>
+                </div>
+
+                <!-- 2. Musk-e-Khas -->
+                <div class="glass-card package-card featured fade-up-gsap delay-1 mist-hover">
+                    <div class="card-image-wrapper aura-target">
+                        <img src="assets/pkg_premium.png" alt="Musk-e-Khas">
+                        <div class="aura-glow"></div>
+                    </div>
+                    <div class="card-content">
+                        <h3>Musk-e-Khas</h3>
+                        <p class="pkg-subtitle">"Whispers of Elegance"</p>
+                        <p class="pkg-desc">A refreshing, airy fusion of white florals and rare musk, designed for the
+                            sophisticated modern aristocrat.</p>
+                        <button class="btn-royal js-explore">Explore Musk</button>
+                    </div>
+                </div>
+
+                <!-- 3. Royal Amber -->
+                <div class="glass-card package-card fade-up-gsap delay-2 mist-hover">
+                    <div class="card-image-wrapper aura-target">
+                        <img src="assets/pkg_essential.png" alt="Royal Amber">
+                        <div class="aura-glow"></div>
+                    </div>
+                    <div class="card-content">
+                        <h3>Royal Amber</h3>
+                        <p class="pkg-subtitle">"Timeless Warmth"</p>
+                        <p class="pkg-desc">A mysterious base of dark amber and saffron silk, delivering ultimate
+                            presence and power.</p>
+                        <button class="btn-royal-outline js-explore">Explore Amber</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+     <!-- SECTION 3: DISCOVERY KIT (TEST ACCOUNT) -->
+    <section id="discovery" class="discovery-section parallax-parent">
+        <div class="discovery-bg parallax-child" data-speed="0.2">
+            <!-- Simulated deep emerald/charcoal gradient background via CSS -->
+        </div>
+        <div class="containe5463sr discovery-container">
+            <div class="discovery-visual fade-right-gsap">
+                <div class="glass-vials-showcase">
+                    <img src="assets/discovery_kit.png" alt="5 Miniature 5ml Vials Discovery Set">
+                    <div class="mist-overlay"></div>
+                </div>
+            </div>
+            <div class="discovery-text fade-left-gsap">
+                <h2 class="section-title">The Discovery Kit</h2>
+                <div class="gold-divider left"></div>
+                <h3>Try before you buy.</h3>
+                <p class="discovery-desc">Embark on a sensory journey through our finest creations. The set includes
+                    five meticulously beautifully crafted 5ml miniature vials.</p>
+                <div class="highlight-box glass-morphism">
+                    <p>Experience the Discovery Set today and receive <strong>35% OFF</strong> on your first full-size
+                        bottle when you register a Test Account.</p>
+                </div>
+                <button class="btn-wax-style js-claim-test">
+                    <i class="fas fa-gem"></i> Acquire the Set
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION: TESTIMONIALS -->
+    <section id="testimonials" class="testimonials-section">
+        <div class="container text-center">
+            <h2 class="section-title fade-up-gsap">Royal Testimonials</h2>
+            <div class="gold-divider fade-up-gsap"></div>
+            <div class="testimonials-grid">
+                <div class="glass-card testimonial-card fade-up-gsap">
+                    <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                            class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                    <p>"The longevity of <strong>Oud Al-Yusuf</strong> is absolutely remarkable. I can still smell the
+                        rich, royal notes after a full day's event."</p>
+                    <h4>Ahmed R.</h4>
+                </div>
+                <div class="glass-card testimonial-card fade-up-gsap featured-testimonial">
+                    <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                            class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                    <p>"<strong>Musk-e-Khas</strong> is pure elegance in a bottle. It's my signature scent now. The
+                        Eastern heritage shines through beautifully."</p>
+                    <h4>Sarah K.</h4>
+                </div>
+                <div class="glass-card testimonial-card fade-up-gsap">
+                    <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                            class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                    <p>"<strong>Royal Amber</strong> has an intoxicating depth that I've never experienced before. A
+                        true masterpiece from Bin Yusuf."</p>
+                    <h4>Omar F.</h4>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="royal-footer">
+        <div class="container footer-flex">
+            <div class="footer-brand">
+                <div class="footer-logo-monogram">BY</div>
+                <h2>Bin Yusuf</h2>
+                <p>Royal Fragrances</p>
+                <div class="contact-details">
+                    <p><i class="fas fa-phone"></i> +92 301 6364125</p>
+                    <p><i class="fas fa-envelope"></i> info@binyusuf.com</p>
+                    <p><i class="fas fa-map-marker-alt"></i> Elite Fragrance Plaza, Suite 402, Dubai, UAE</p>
+                </div>
+            </div>
+            <div class="footer-links">
+                <a href="#hero">Home</a>
+                <a href="#about">Our Story</a>
+                <a href="#packages">Shop Now</a>
+                <a href="#discovery">Discovery Kit</a>
+            </div>
+            <div class="footer-socials">
+                <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                <a href="#" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+            </div>
+        </div>
+        <div class="footer-copyright">
+            <p>&copy; 2026 Bin Yusuf. All Rights Reserved</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
